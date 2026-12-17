@@ -1,0 +1,12 @@
+{
+  "name": "scanley",
+  "displayName": "Scanley",
+  "version": "1.0.0",
+  "description": "Open approved Scanley website fixes in Cursor, review implementation requirements and report shipped changes for verification.",
+  "author": {"name": "Scanley", "email": "hello@meetscanley.com"},
+  "homepage": "https://meetscanley.com/coding-agents",
+  "repository": "https://github.com/21Rates/scanley-cursor",
+  "logo": "assets/icon.png",
+  "keywords": ["mcp", "ai-search", "website", "marketing", "crm"],
+  "mcpServers": "./mcp.json"
+}
